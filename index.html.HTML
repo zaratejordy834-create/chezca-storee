@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chezca Store | Makeup & Beauty</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --rosa-principal: #ff85a1;
+            --rosa-oscuro: #f75c7e;
+            --dorado: #d4af37;
+            --fondo: #fffafb;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: var(--fondo);
+            color: #333;
+        }
+
+        header {
+            background: white;
+            padding: 30px;
+            text-align: center;
+            border-bottom: 3px solid var(--rosa-principal);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            margin: 0;
+            color: var(--rosa-oscuro);
+            letter-spacing: 3px;
+        }
+
+        .social-links {
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            text-decoration: none;
+            font-size: 24px;
+            margin: 0 15px;
+            transition: 0.3s;
+        }
+
+        .fa-whatsapp { color: #25D366; }
+        .fa-instagram { color: #E1306C; }
+
+        .social-links a:hover { transform: scale(1.2); display: inline-block; }
+
+        .grid-productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            padding: 40px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .card:hover { transform: translateY(-5px); }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover; /* Esto hace que la foto no se deforme */
+        }
+
+        .info {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .precio {
+            color: var(--rosa-oscuro);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .btn-pedido {
+            background-color: #25D366;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 50px;
+            display: inline-block;
+            margin-top: 10px;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            background: #fce4ec;
+            padding: 20px;
+            text-align: center;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>CHEZCA STORE</h1>
+        <p>Tu belleza, nuestra pasión</p>
+        <div class="social-links">
+            <a href="https://www.instagram.com/chezca_1103/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/+573005517190" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </header>
+
+    <div class="grid-productos">
+        
+        <div class="card">
+            <img src="https://ame.com.co/cdn/shop/files/COMBO-LIPGLOSSX3.png?v=1751570432&width=720" alt="Gloss">
+            <div class="info">
+                <h3>Gloss</h3>
+                <p class="precio">$15.000</p>
+                <a href="https://wa.me/+573005517190?text=Hola!%20Me%20interesa%20el%20Labial%20Red%20Velvet" class="btn-pedido">
+                    <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                </a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://www.girlymaquillaje.com/wp-content/uploads/FOTOS-CLASSIC-WEB-11_1080x1080.webp.jpeg" alt="Sombras Atenea">
+            <div class="info">
+                <h3>Sombras Atenea</h3>
+                <p class="precio">$25.000</p>
+                <a href="https://wa.me/+573005517190?text=Hola!%20Me%20interesa%20la%20Paleta%20Nude" class="btn-pedido">
+                    <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                </a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://bloomsmakeup.com/cdn/shop/files/Atenea_Mayo_Ecommerce0663_1080x1080_fa0a18be-edfb-4f96-8d4e-d366c89d4323.webp?v=1738896258&width=600" alt="Kit de Brochas">
+            <div class="info">
+                <h3>Kit de Brochas</h3>
+                <p class="precio">$35.000</p>
+                <a href="https://wa.me/+573005517190?text=Hola!%20Me%20interesa%20el%20Kit%20de%20Brochas" class="btn-pedido">
+                    <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Chezca Store. Hecho con mucho amor ✨</p>
+    </footer>
+
+</body>
+</html>
